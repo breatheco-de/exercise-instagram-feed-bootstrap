@@ -62,6 +62,7 @@ You have the online lesson about bootstrap and the cheat sheet about bootstrap i
 - Talk to senior developers you know. 
 - Talk to the mentors over slack.
 - Don't be afraid to ask!
+- And, last but nol least... GOOD LUCK!
 
 ### What **NOT** to do if you are stuck??
 
