@@ -1,5 +1,5 @@
 <!-- hide -->
-# El Feed de Fotos de Instagram (con Bootstrap)
+# Feed de Fotos de Instagram (con Bootstrap)
 <!-- endhide -->
 
 Como programador, tienes la tarea de replicar una imagen como un sitio web.
