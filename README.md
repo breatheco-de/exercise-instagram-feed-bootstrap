@@ -1,5 +1,5 @@
 <!-- hide -->
-# The Instagram Photo Feed (with Bootstrap)
+# The Instagram Photo Feed (This should be done only with the Bootstrap, no css please!!..)
 <!-- endhide -->
 
 As a developer, you are given the task to replicate a picture as a website.
