@@ -12,7 +12,7 @@ No clones este repositorio porque vamos a usar una plantilla diferente.
 
 Recomendamos abrir el `repositorio de la plantilla html` usando un entorno de desarrollo como [Codespaces](https://4geeks.com/es/lesson/tutorial-de-github-codespaces) (recomendado) o [Gitpod](https://4geeks.com/es/lesson/como-utilizar-gitpod). Alternativamente, puedes clonarlo en tu computadora local usando el comando `git clone`.
 
-Este es el repositorio que necesitas abrir o clonar:
+Este es el repositorios que necesitas abrir o clonar:
 
 ```text
 https://github.com/4GeeksAcademy/html-hello
